@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact | Shista Chakma</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Raleway:wght@400;500&family=Poppins:wght@300;400;500&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Inserted nav through js -->
+    <div id="nav-container"></div>
+
+    <!-- Contact Page Content -->
+    <div class="contact-page">
+      <div class="contact">
+        <h1>SEND ME A MESSAGE</h1>
+        <p>
+          I'm here to help! Whether you have a question, need a quote, or just
+          want to chat about your next project, I'd love to hear from you.
+        </p>
+        <form id="contactForm">
+          <input
+            type="text"
+            name="Name"
+            autocomplete="off"
+            placeholder="ENTER YOUR NAME"
+            required
+          />
+          <input
+            type="email"
+            name="Email"
+            autocomplete="off"
+            placeholder="ENTER YOUR EMAIL"
+            required
+          />
+          <input
+            type="tel"
+            name="Number"
+            autocomplete="off"
+            placeholder="PHONE NUMBER"
+          />
+          <textarea
+            name="Message"
+            placeholder="YOUR MESSAGE"
+            required
+          ></textarea>
+          <button type="submit">
+            <span>SEND</span>
+            <i class="fa-solid fa-paper-plane" id="sendIcon"></i>
+          </button>
+        </form>
+      </div>
+    </div>
+
+    <!-- Inserted footer through js -->
+    <div id="footer-container"></div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
